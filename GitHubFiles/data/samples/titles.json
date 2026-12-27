@@ -1,0 +1,20 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000002"
+  },
+  "name": "Interstellar",
+  "description": "Explorers cross a wormhole to find a home for humanity.",
+  "genres": [
+    "Science Fiction",
+    "Adventure",
+    "Drama"
+  ],
+  "releaseYear": 2014,
+  "durationMin": 169,
+  "videoUrl": "https://media.example.com/interstellar.mp4",
+  "ratingStats": {
+    "average": 4.8,
+    "count": 12500,
+    "sum": 60000
+  }
+}

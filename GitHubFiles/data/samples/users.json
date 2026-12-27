@@ -1,0 +1,34 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000001"
+  },
+  "name": "Aigerim Saparova",
+  "email": "aigerim@example.com",
+  "createdAt": {
+    "$date": "2026-09-01T00:00:00Z"
+  },
+  "subscription": {
+    "subscriptionId": {
+      "$oid": "675000000000000000000005"
+    },
+    "plan": "Premium",
+    "status": "active",
+    "startDate": {
+      "$date": "2026-12-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2027-01-01T00:00:00Z"
+    }
+  },
+  "recentWatches": [
+    {
+      "titleId": {
+        "$oid": "675000000000000000000002"
+      },
+      "progressSec": 1800,
+      "watchedAt": {
+        "$date": "2026-12-20T00:00:00Z"
+      }
+    }
+  ]
+}
